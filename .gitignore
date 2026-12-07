@@ -1,0 +1,22 @@
+# ===== LockIn - Fichiers à ne jamais versionner =====
+
+# Dépendances
+node_modules/
+venv/
+__pycache__/
+
+# Variables d'environnement (secrets réels)
+.env
+.env.local
+
+# Base de données réelle (données sensibles !)
+*.db
+*.sqlite
+*.sqlite3
+data/*.db
+
+# Fichiers temporaires / système
+.DS_Store
+Thumbs.db
+*.log
+tmp/
