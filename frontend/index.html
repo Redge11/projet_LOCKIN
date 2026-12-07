@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LockIn — Gestionnaire de mots de passe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <img src="../assets/logo.svg" alt="Logo LockIn" class="logo" />
+    <div>
+      <h1>LockIn</h1>
+      <p class="tagline">Vos identifiants, sous clé.</p>
+    </div>
+  </header>
+
+  <main>
+    <!-- Formulaire : Ajouter (Create) / Modifier (Update) -->
+    <section class="card" id="form-card">
+      <h2 id="form-title">Ajouter une entrée</h2>
+      <form id="entry-form">
+        <input type="hidden" id="entry-id" />
+        <label for="site">Site / Application</label>
+        <input type="text" id="site" placeholder="ex : github.com" required />
+
+        <label for="login">Identifiant</label>
+        <input type="text" id="login" placeholder="ex : jean.dupont@mail.com" required />
+
+        <label for="password">Mot de passe</label>
+        <input type="text" id="password" placeholder="ex : S3cure!2026" required />
+
+        <div class="form-actions">
+          <button type="submit" id="submit-btn" class="btn primary">Ajouter</button>
+          <button type="button" id="cancel-btn" class="btn ghost hidden">Annuler</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Liste : Afficher (Read), Modifier (Update), Supprimer (Delete) -->
+    <section class="card">
+      <h2>Mes identifiants</h2>
+      <ul id="entries-list" class="entries"></ul>
+      <p id="empty-state" class="empty">Aucune entrée pour le moment. Ajoutez-en une ci-dessus !</p>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <p>LockIn — Projet pédagogique (module Méthodologie DevOps). Les mots de passe sont chiffrés côté serveur.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
